@@ -1,0 +1,31 @@
+product_id,product_name,category,supplier,price
+1,Product_1,Smart Watches,TechSource Ltd,862
+2,Product_2,Headphones,Global Devices Inc,173
+3,Product_3,Headphones,NextGen Suppliers,408
+4,Product_4,Accessories,TechSource Ltd,587
+5,Product_5,Tablets,TechSource Ltd,236
+6,Product_6,Smart Watches,ElectroHub,617
+7,Product_7,Smart Watches,NextGen Suppliers,569
+8,Product_8,Headphones,ElectroHub,234
+9,Product_9,Headphones,Global Devices Inc,637
+10,Product_10,Tablets,TechSource Ltd,773
+11,Product_11,Laptops,Prime Electronics,558
+12,Product_12,Laptops,TechSource Ltd,538
+13,Product_13,Smart Watches,Prime Electronics,307
+14,Product_14,Smart Watches,ElectroHub,471
+15,Product_15,Headphones,ElectroHub,245
+16,Product_16,Headphones,Global Devices Inc,1095
+17,Product_17,Smart Watches,NextGen Suppliers,1138
+18,Product_18,Accessories,TechSource Ltd,1041
+19,Product_19,Laptops,NextGen Suppliers,1450
+20,Product_20,Smart Watches,Global Devices Inc,1407
+21,Product_21,Accessories,Global Devices Inc,290
+22,Product_22,Tablets,NextGen Suppliers,1092
+23,Product_23,Laptops,NextGen Suppliers,989
+24,Product_24,Headphones,ElectroHub,1201
+25,Product_25,Smartphones,Global Devices Inc,890
+26,Product_26,Tablets,NextGen Suppliers,624
+27,Product_27,Laptops,ElectroHub,321
+28,Product_28,Headphones,ElectroHub,1296
+29,Product_29,Headphones,NextGen Suppliers,79
+30,Product_30,Accessories,NextGen Suppliers,913
